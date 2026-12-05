@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jābāla Upaniṣad — Khaṇḍa by Khaṇḍa</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Jābāla Upaniṣad Study</span><span class="bl-mr lang-mr">जाबाल उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<h1>जाबालोपनिषत्</h1>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Jābāla Upaniṣad — Khaṇḍa by Khaṇḍa</span><span class="bl-mr lang-mr">जाबाल उपनिषद — खण्डानुसार</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Jābāla is Yājñavalkya&#x27;s teaching on renunciation, and it begins by moving the holiest place on earth inside the person. Bṛhaspati asks about Kurukṣetra — the gods&#x27; sacrificial ground, the seat of all beings, the abode of Brahman — and the answer is that Kurukṣetra is the Avimukta, the Never-Abandoned seat within, where at the parting of the breaths Rudra teaches the brahman that carries a creature across to immortality. Atri then asks how the infinite, unmanifest Self is to be known, and learns its address: established in the Avimukta, between Varaṇā and Nāśī, at the junction of the brows and the nose, the meeting-point of two worlds; the students ask by what repetition immortality is won, and are given the Śatarudrīya. Then Janaka of Videha asks the question the text is remembered by — &#x27;expound renunciation to me&#x27; — and receives both an order and its override: the stages of life in their sequence, and the rule that the very day dispassion dawns, that very day one renounces, one&#x27;s fire offered into breath itself. Atri&#x27;s last question dissolves the renouncer&#x27;s own badge: how is a man without the sacred thread a brāhmaṇa? Because his sacred thread is the Self. And the text closes with no question at all — the ancient paramahaṃsas, and the portrait of the renouncer who has cast even his staff and thread into the water, and dwells anywhere, the same in gain and loss, until renunciation itself carries off the body.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जाबाला म्हणजे याज्ञवल्क्याचा संन्यास-उपदेश, आणि त्याची सुरुवात पृथ्वीवरील सर्वांत पवित्र स्थान व्यक्तीच्या आत नेऊन होते. बृहस्पती कुरुक्षेत्राबद्दल विचारतो — देवांचे यज्ञक्षेत्र, सर्व भूतांचे आसन, ब्रह्माचे निवासस्थान — आणि उत्तर असे आहे की कुरुक्षेत्र म्हणजे अविमुक्त, आतले कधीही न सोडलेले आसन, जिथे प्राण जाताना रुद्र प्राण्याला अमरत्वाकडे पार नेणारे ब्रह्म शिकवतो. मग अत्री अनंत, अव्यक्त आत्मा कसा जाणावा असे विचारतो, आणि त्याला त्याचे ठिकाण कळते: अविमुक्तात प्रतिष्ठित, वरणा व नाशी यांच्यामध्ये, भुवया व नाक यांच्या संधीवर, दोन लोकांचा मीलन-बिंदू; विद्यार्थी कशाच्या जपाने अमरत्व मिळते असे विचारतात, आणि त्यांना शतरुद्रीय दिले जाते. मग वैदेह जनक ते मागणे करतो ज्यामुळे ग्रंथ स्मरणात राहतो — &#x27;मला संन्यास सांगा&#x27; — आणि त्याला क्रम व त्याला ओलांडणारा नियम दोन्ही मिळतात: जीवनाचे टप्पे त्यांच्या क्रमाने, आणि वैराग्य उत्पन्न होईल त्याच दिवशी संन्यास घ्यावा हा नियम, स्वतःचा अग्नी प्राणातच अर्पण केलेला. अत्रीचा शेवटचा प्रश्न संन्याशाची स्वतःची खूणच विरघळवतो: यज्ञोपवीताशिवाय मनुष्य ब्राह्मण कसा? कारण त्याचे यज्ञोपवीत म्हणजे आत्मा. आणि ग्रंथ कोणत्याही प्रश्नाशिवाय संपतो — पुरातन परमहंस, आणि स्वतःचा दंड व धागाही पाण्यात टाकलेल्या, कुठेही राहणाऱ्या, लाभ व हानीत समान असलेल्या संन्याशाचे चित्र, शेवटी संन्यासच देह घेऊन जाईपर्यंत.</p></div>
+<div class="verse-block">
+  <div class="trans-label">Śānti-mantra · शान्तिमन्त्रः</div>
+  <div class="deva verse-deva" style="font-size:1.25rem;line-height:2">ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते । पूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥ ॐ शान्तिः शान्तिः शान्तिः ॥</div>
+  <div class="verse-iast">oṃ pūrṇamadaḥ pūrṇamidaṃ pūrṇātpūrṇamudacyate । pūrṇasya pūrṇamādāya pūrṇamevāvaśiṣyate ॥ oṃ śāntiḥ śāntiḥ śāntiḥ ॥</div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Om. That is full; this is full. From fullness, fullness comes forth. Taking fullness away from fullness, fullness alone remains. Om, peace, peace, peace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ओं. ते पूर्ण आहे; हे पूर्ण आहे. पूर्णातून पूर्ण निघते. पूर्णातून पूर्ण घेतले तरी पूर्णच उरते. ओं, शांती, शांती, शांती.</p></div></div>
+  <p class="meta" style="text-align:left;margin-top:.8rem"><span class="lang-en">The śānti of the text as the witnesses carry it, at the head and at the tail: witness A gives the full verse followed by &#x27;oṃ śāntiḥ śāntiḥ śāntiḥ&#x27; at the head, and an abbreviated form at the tail (its file writes &#x27;śātiḥ&#x27; for &#x27;śāntiḥ&#x27;, kept as received in the head-and-tail record); witness B gives the verse alone in both places. Witness A additionally prefixes a maṅgala verse, which B and the 1872 print lack; the verse is presented on the overview page.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>साक्षीदार वाहतात तसा ग्रंथाचा शांतिपाठ, आरंभी व शेवटी: साक्षीदार A आरंभी संपूर्ण श्लोक &#x27;ओं शान्तिः शान्तिः शान्तिः&#x27; सह देतो, आणि शेवटी संक्षिप्त रूपात (त्याची फाइल &#x27;शान्तिः&#x27; साठी &#x27;शातिः&#x27; लिहिते, मुख-शेवट नोंदीत प्राप्त तसे ठेवलेले); साक्षीदार B दोन्ही ठिकाणी केवळ श्लोक देतो. साक्षीदार A अधिक म्हणून एक मंगलश्लोक आधी जोडतो, जो B व 1872 छपाईत नाही; तो श्लोक विहंगमदर्शन (overview) पानावर सादर केला आहे.</span></p>
+</div>
+<a class="about-card" href="overview.html">
+  <h3><span class="bl-en lang-en">About this Upaniṣad →</span><span class="bl-mr lang-mr">या उपनिषदाविषयी →</span></h3>
+  <p style="margin:0"><span class="lang-en">The whole text at a glance: where the Jābāla stands in the Śukla Yajurveda tradition, among the Saṃnyāsa Upaniṣads and in the Muktikā canon (no. 13) — and the Atharvaveda its own colophons name — its frame of Yājñavalkya questioned by Bṛhaspati, Atri, the brahmacārins and Janaka, its teaching of the Avimukta within, the order and the day of renunciation, the Self as the true sacred thread and the paramahaṃsa, its three mūla witnesses and the adjudications between them, the sources of this edition, and its classical commentary, Upaniṣadbrahmayogin&#x27;s Vyākhyā (there is no bhāṣya of Śaṅkara on this Upaniṣad).</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण ग्रंथ एका दृष्टिक्षेपात: जाबाला शुक्ल-यजुर्वेद परंपरेत, संन्यास उपनिषदांमध्ये व मुक्तिका-सूचीत (क्र. 13) कुठे बसते — आणि त्याची स्वतःची समाप्तिवाक्ये नाव घेतात तो अथर्ववेद — याज्ञवल्क्याला बृहस्पती, अत्री, ब्रह्मचारी व जनक यांनी विचारलेली त्याची चौकट, आतल्या अविमुक्ताचा त्याचा उपदेश, संन्यासाचा क्रम व दिवस, आत्मा हेच खरे यज्ञोपवीत व परमहंस, त्याचे तीन मूलपाठ-साक्षीदार व त्यांच्यातील निर्णय, या आवृत्तीचे स्रोत, आणि त्याची शास्त्रीय टीका, उपनिषद्ब्रह्मयोगींची व्याख्या (या उपनिषदावर शंकराचार्यांचे भाष्य नाही).</span></p>
+</a>
+
+<a class="ch-card" href="chandas.html">
+  <h3><span class="bl-en lang-en">Metres in this Jābāla Upaniṣad →</span><span class="bl-mr lang-mr">जाबाल उपनिषदातील छंद →</span></h3>
+  <div class="deva">छंद</div>
+  <p class="meta"><span class="bl-en lang-en">6 of 6 khaṇḍas carry a verified form · Prose (gadya)</span><span class="bl-mr lang-mr">6 खंडांपैकी 6 साठी पडताळलेले गद्य/पद्य रूप आहे · गद्य</span></p>
+</a>
+<div class="glance"><h3><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h3><ul><li><span class="bl-en lang-en">6 sections and 6 pages, one for each khaṇḍa. The longest section is Khaṇḍa 1 (1 pages).</span><span class="bl-mr lang-mr">6 विभाग आणि 6 पाने. सर्वांत मोठा विभाग: खंड 1 (1 पाने).</span></li></ul></div>
+<div class="glance"><h3><span class="bl-en lang-en">Where to start</span><span class="bl-mr lang-mr">कुठून सुरुवात करावी</span></h3><ul><li><a href="overview.html"><span class="bl-en lang-en">Overview</span><span class="bl-mr lang-mr">विहंगावलोकन</span></a>: <span class="bl-en lang-en">the text, its place in the Veda, its commentaries and how to read this library.</span><span class="bl-mr lang-mr">ग्रंथ, वेदातील त्याचे स्थान, भाष्ये आणि हे ग्रंथालय कसे वाचावे.</span></li><li><a href="khanda-01/index.html"><span class="bl-en lang-en">First section</span><span class="bl-mr lang-mr">पहिला विभाग</span></a>: <span class="bl-en lang-en">Khaṇḍa 1 — Kurukṣetra Within: The Avimukta and the Tāraka-Brahma</span><span class="bl-mr lang-mr">खंड 1 — अंतर्यामी कुरुक्षेत्र: अविमुक्त आणि तारक-ब्रह्म</span></li></ul></div>
+<h2 class="catch"><span class="bl-en lang-en">The six khaṇḍas — the text's own sections</span><span class="bl-mr lang-mr">सहा खंड — ग्रंथाचे स्वतःचे विभाग</span></h2>
+
+<a class="ch-card" href="khanda-01/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 1 — Kurukṣetra Within: The Avimukta and the Tāraka-Brahma</span><span class="bl-mr lang-mr">खंड 1 — अंतर्यामी कुरुक्षेत्र: अविमुक्त आणि तारक-ब्रह्म</span></h3>
+  <p><span class="lang-en">Bṛhaspati asks about Kurukṣetra, and the sacred field is moved within: it is the Avimukta, the never-abandoned seat where, at the parting of the breaths, Rudra teaches the ferrying brahman — serve it, and never abandon it.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>बृहस्पती कुरुक्षेत्राबद्दल विचारतो, आणि पवित्र क्षेत्र आत नेले जाते: ते म्हणजे अविमुक्त, कधीही न सोडलेले आसन, जिथे प्राण जाताना रुद्र पार नेणारे ब्रह्म शिकवतो — त्याची सेवा करावी, व ते कधीही सोडू नये.</span></p>
+</a>
+<a class="ch-card" href="khanda-02/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 2 — The Unmanifest Self Seated between Varaṇā and Nāśī</span><span class="bl-mr lang-mr">खंड 2 — वरणा आणि नाशी यांच्यामध्ये विराजमान अव्यक्त आत्मा</span></h3>
+  <p><span class="lang-en">Atri asks how the infinite, unmanifest Self is to be known: it is established in the Avimukta, between Varaṇā and Nāśī, at the junction of the brows and the nose, where two worlds meet.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>अत्री अनंत, अव्यक्त आत्मा कसा जाणावा असे विचारतो: तो अविमुक्तात प्रतिष्ठित आहे, वरणा व नाशी यांच्यामध्ये, भुवया व नाक यांच्या संधीवर, जिथे दोन लोक मिळतात.</span></p>
+</a>
+<a class="ch-card" href="khanda-03/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 3 — The Śatarudrīya Japa</span><span class="bl-mr lang-mr">खंड 3 — शतरुद्रीय जप</span></h3>
+  <p><span class="lang-en">The brahmacārins ask by the repetition of what immortality is won, and receive a single answer: the Śatarudrīya, whose names are the names of immortality itself.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मचारी कशाच्या जपाने अमरत्व मिळते असे विचारतात, आणि त्यांना एकच उत्तर मिळते: शतरुद्रीय, ज्याची नावे ही अमरत्वाचीच नावे आहेत.</span></p>
+</a>
+<a class="ch-card" href="khanda-04/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 4 — Saṃnyāsa: The Order of Life, the Day of Dispassion and the Fire Rite</span><span class="bl-mr lang-mr">खंड 4 — संन्यास: आश्रम, वैराग्याचा दिवस आणि अग्निविधी</span></h3>
+  <p><span class="lang-en">Janaka asks for renunciation: the order of the āśramas, the rule of the very day of dispassion, and the fire rite that offers the householder&#x27;s fire into breath — or, failing fire, into water.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>जनक संन्यास मागतो: आश्रमांचा क्रम, वैराग्याच्या त्याच दिवसाचा नियम, आणि गृहस्थाचा अग्नी प्राणात — किंवा, अग्नी नसल्यास, पाण्यात — अर्पण करणारा अग्निविधी.</span></p>
+</a>
+<a class="ch-card" href="khanda-05/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 5 — The Self as the True Yajñopavīta, and the Wandering Ascetic</span><span class="bl-mr lang-mr">खंड 5 — आत्मा हेच खरे यज्ञोपवीत, आणि परिव्राजक संन्यासी</span></h3>
+  <p><span class="lang-en">Atri asks how a threadless man is a brāhmaṇa: his sacred thread is the Self. Then the wanderer&#x27;s rule, and the sanctioned ways of leaving the body.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>अत्री धाग्याशिवायचा मनुष्य ब्राह्मण कसा असे विचारतो: त्याचे यज्ञोपवीत म्हणजे आत्मा. मग परिव्राजकाचा नियम, आणि शरीर सोडण्याचे अनुज्ञात मार्ग.</span></p>
+</a>
+<a class="ch-card" href="khanda-06/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 6 — The Paramahaṃsas and the Casting Off of Every Mark</span><span class="bl-mr lang-mr">खंड 6 — परमहंस आणि सर्व चिन्हांचा त्याग</span></h3>
+  <p><span class="lang-en">No question and no answer: the ancient paramahaṃsas named, every ascetic mark cast into the waters with &#x27;bhūḥ, svāhā&#x27;, and the portrait of the renouncer who dwells anywhere, the same in gain and loss.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>प्रश्न नाही व उत्तरही नाही: पुरातन परमहंसांची नावे, प्रत्येक संन्यास-खूण &#x27;भूः स्वाहा&#x27; म्हणून पाण्यात, आणि कुठेही राहणाऱ्या, लाभ व हानीत समान असलेल्या संन्याशाचे चित्र.</span></p>
+</a>
+<h2 class="catch"><span class="bl-en lang-en">The 6 khaṇḍas — map of the whole text</span><span class="bl-mr lang-mr">6 खंड — संपूर्ण ग्रंथाचा नकाशा</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The 6 khaṇḍas of the whole text, each its own section. The khaṇḍa division is the text&#x27;s own — 54 numbered sentences in all — and the arc runs from the sacred field made inward, through the seat of the Self and the Śatarudrīya japa, to the law of renunciation, the Self as the true sacred thread, and the portrait of the paramahaṃsa.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>संपूर्ण ग्रंथाचे 6 खंड, प्रत्येक स्वतःचा विभाग. खंड-विभागणी ग्रंथाची स्वतःची आहे — एकूण 54 क्रमांकित वाक्ये — आणि वळण आत केलेल्या पवित्र क्षेत्राकडून, आत्म्याचे आसन व शतरुद्रीय जप यांतून, संन्यास-नियमाकडे, आत्मा हेच खरे यज्ञोपवीत याकडे, आणि परमहंसाच्या चित्राकडे जाते.</p></div>
+<table class="tbl"><tr><th>Khaṇḍa</th><th>First line</th><th>Section</th></tr><tr><td><a href="khanda-01/khanda-1.html"><span class="bl-en lang-en">Khaṇḍa 1</span><span class="bl-mr lang-mr">खण्ड 1</span></a></td><td><span class="deva">ओं बृहस्पतिरुवाच याज्ञवल्क्यं यदनु कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम् । अविमुक्तं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम् । तस्माद्यत्र क्वचन गच्छति तदेव मन्येत तदविमुक्तमेव । इदं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम् ॥ अत्र हि जन्तोः प्राणेषूत्क्रममाणेषु रुद्रस्तारकं ब्रह्म व्याचष्टे येनासावमृती भूत्वा मोक्षी भवति । तस्मादविमुक्तमेव निषेवेत अविमुक्तं न विमुञ्चेदेवमेवैतद्याज्ञवल्क्यः</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — Kurukṣetra Within: The Avimukta and the Tāraka-Brahma</span><span class="bl-mr lang-mr">खंड 1 — अंतर्यामी कुरुक्षेत्र: अविमुक्त आणि तारक-ब्रह्म</span></td></tr><tr><td><a href="khanda-02/khanda-2.html"><span class="bl-en lang-en">Khaṇḍa 2</span><span class="bl-mr lang-mr">खण्ड 2</span></a></td><td><span class="deva">अथ हैनमत्रिः पप्रच्छ याज्ञवल्क्यं य एषोऽनन्तोऽव्यक्त आत्मा तं कथमहं विजानीयामिति ॥ स होवाच याज्ञवल्क्यः सोऽविमुक्त उपास्यो य एषोऽनन्तोऽव्यक्त आत्मा सोऽविमुक्ते प्रतिष्ठित इति ॥ सोऽविमुक्तः कस्मिन्प्रतिष्ठित इति । वरणायां नाश्यां च मध्ये प्रतिष्ठित इति ॥ का वै वरणा का च नाशीति । सर्वानिन्द्रियकृतान्दोषान्वारयतीति तेन वरणा भवति ॥ सर्वानिन्द्रियकृतान्पापान्नाशयतीति तेन नाशी भवतीति ॥ कतमं चास्य स्थानं भवतीति । भ्रुवोर्घ्राणस्य च यः सन्धिः स एष द्यौर्लोकस्य परस्य च सन्धिर्भवतीति । एतद्वै सन्धिं सन्ध्यां ब्रह्मविद उपासत इति । सोऽविमुक्त उपास्य इति । सोऽविमुक्तं ज्ञानमाचष्टे । यो वैतदेवं वेदेति</span></td><td><span class="bl-en lang-en">Khaṇḍa 2 — The Unmanifest Self Seated between Varaṇā and Nāśī</span><span class="bl-mr lang-mr">खंड 2 — वरणा आणि नाशी यांच्यामध्ये विराजमान अव्यक्त आत्मा</span></td></tr><tr><td><a href="khanda-03/khanda-3.html"><span class="bl-en lang-en">Khaṇḍa 3</span><span class="bl-mr lang-mr">खण्ड 3</span></a></td><td><span class="deva">अथ हैनं ब्रह्मचारिण ऊचुः किं जप्येनामृतत्वं ब्रूहीति ॥ स होवाच याज्ञवल्क्यः । शतरुद्रियेणेत्येतान्येव ह वा अमृतस्य नामानि ॥ एतैर्ह वा अमृतो भवतीति एवमेवैतद्याज्ञवल्क्यः</span></td><td><span class="bl-en lang-en">Khaṇḍa 3 — The Śatarudrīya Japa</span><span class="bl-mr lang-mr">खंड 3 — शतरुद्रीय जप</span></td></tr><tr><td><a href="khanda-04/khanda-4.html"><span class="bl-en lang-en">Khaṇḍa 4</span><span class="bl-mr lang-mr">खण्ड 4</span></a></td><td><span class="deva">अथ हैनं जनको वैदेहो याज्ञवल्क्यमुपसमेत्योवाच भगवन्संन्यासं ब्रूहीति । स होवाच याज्ञवल्क्यः । ब्रह्मचर्यं परिसमाप्य गृही भवेत् । गृही भूत्वा वनी भवेत् । वनी भूत्वा प्रव्रजेत् । यदि वेतरथा ब्रह्मचर्यादेव प्रव्रजेद्गृहाद्वा वनाद्वा ॥ अथ पुनरव्रती वा व्रती वा स्नातको वाऽस्नातको वोत्सन्नाग्निरनग्निको वा यदहरेव विरजेत्तदहरेव प्रव्रजेत् । तद्धैके प्राजापत्यामेवेष्टिं कुर्वन्ति । तदु तथा न कुर्यादाग्नेयीमेव कुर्यात् ॥ अग्निर्ह वै प्राणः प्राणमेव तथा करोति ॥ त्रैधातवीयामेव कुर्यात् । एतयैव त्रयो धातवो यदुत सत्त्वं रजस्तम इति ॥ अयं ते योनिरृत्विजो यतो जातो अरोचथाः । तं जानन्नग्न आरोहाथा नो वर्धय रयिम् । इत्यनेन मन्त्रेणाग्निमाजिघ्रेत् ॥ एष ह वा अग्नेर्योनिर्यः प्राणः प्राणं गच्छ स्वाहेत्येवमेवैतदाह ॥ ग्रामादग्निमाहृत्य पूर्वदग्निमाघ्रापयेत् ॥ यद्यग्निं न विन्देदप्सु जुहुयात् । आपो वै सर्वा देवताः सर्वाभ्यो देवताभ्यो जुहोमि स्वाहेति हुत्वोधृत्य प्राश्नीयात्साज्यं हविरनामयं मोक्षमन्त्रः त्रय्यैवं वदेत् । एतद्ब्रह्मैतदुपासितव्यम् । एवमेवैतद्भगवन्निति वै याज्ञवल्क्यः</span></td><td><span class="bl-en lang-en">Khaṇḍa 4 — Saṃnyāsa: The Order of Life, the Day of Dispassion and the Fire Rite</span><span class="bl-mr lang-mr">खंड 4 — संन्यास: आश्रम, वैराग्याचा दिवस आणि अग्निविधी</span></td></tr><tr><td><a href="khanda-05/khanda-5.html"><span class="bl-en lang-en">Khaṇḍa 5</span><span class="bl-mr lang-mr">खण्ड 5</span></a></td><td><span class="deva">अथ हैनमत्रिः पप्रच्छ याज्ञवल्क्यं पृच्छामि त्वा याज्ञवल्क्य अयज्ञोपवीति कथं ब्राह्मण इति । स होवाच याज्ञवल्क्यः । इदमेवास्य तद्यज्ञोपवीतं य आत्मापः प्राश्याचम्यायं विधिः परिव्राजकानाम् । वीराध्वाने वा अनाशके वा अपां प्रवेशे वा अग्निप्रवेशे वा महाप्रस्थाने वा । अथ परिव्राड्विवर्णवासा मुण्डोऽपरिग्रहः शुचिरद्रोही भैक्षणो ब्रह्मभूयाय भवतीति । यद्यातुरः स्यान्मनसा वाचा संन्यसेत् । एष पन्था ब्रह्मणा हानुवित्तस्तेनैति संन्यासी ब्रह्मविदित्येवमेवैष भगवन्निति वै याज्ञवल्क्य</span></td><td><span class="bl-en lang-en">Khaṇḍa 5 — The Self as the True Yajñopavīta, and the Wandering Ascetic</span><span class="bl-mr lang-mr">खंड 5 — आत्मा हेच खरे यज्ञोपवीत, आणि परिव्राजक संन्यासी</span></td></tr><tr><td><a href="khanda-06/khanda-6.html"><span class="bl-en lang-en">Khaṇḍa 6</span><span class="bl-mr lang-mr">खण्ड 6</span></a></td><td><span class="deva">तत्र परमहंसानामसंवर्तकारुणिश्वेतकेतुदुर्वासऋभुनिदाघजड भरतदत्तात्रेयरैवतक प्रभृतयोऽव्यक्तलिङ्गा अव्यक्ताचारा अनुन्मत्ता उन्मत्तवदाचरन्तः । त्रिदण्डं कमण्डलुं शिक्यं पात्रं जलपवित्रं शिखां यज्ञोपवीतं च इत्येतत्सर्वं भूःस्वाहेत्यप्सु परित्यज्यात्मानमन्विच्छेत् ॥ यथा जातरूपधरो निर्ग्रन्थो निष्परिग्रहस्तत्तद्ब्रह्ममार्गे सम्यक्सम्पन्नः शुद्धमानसः प्राणसन्धारणार्थं यथोक्तकाले विमुक्तो भैक्षमाचरन्नुदरपात्रेण लाभालाभयोः समो भूत्वा शून्यागारदेवगृहतृणकूटवल्मीकवृक्षमूलकुलालशालाग् निहोत्रगृहनदीपुलिनगिरिकुहरकन्दरकोटरनिर्झरस्थण्डिलेषु तेष्वनिकेतवास्य प्रयत्नो निर्ममः शुक्लध्यानपरायणोऽध्यात्मनिष्ठोऽशुभकर्म निर्मूलनपरः संन्यासेन देहत्यागं करोति स परमहंसो नाम परमहंसो नामेति</span></td><td><span class="bl-en lang-en">Khaṇḍa 6 — The Paramahaṃsas and the Casting Off of Every Mark</span><span class="bl-mr lang-mr">खंड 6 — परमहंस आणि सर्व चिन्हांचा त्याग</span></td></tr></table>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Jābāla Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">जाबाल उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'jabala-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

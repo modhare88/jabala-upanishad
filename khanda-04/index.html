@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaṇḍa 4 — Saṃnyāsa: The Order of Life, the Day of Dispassion and the Fire Rite — Jābāla Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Jābāla Upaniṣad Study</span><span class="bl-mr lang-mr">जाबाल उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Jābāla</span><span class="bl-mr lang-mr">जाबाल</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 4 — Saṃnyāsa: The Order of Life, the Day of Dispassion and the Fire Rite</span><span class="bl-mr lang-mr">खंड 4 — संन्यास: आश्रम, वैराग्याचा दिवस आणि अग्निविधी</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 4 — Saṃnyāsa: The Order of Life, the Day of Dispassion and the Fire Rite</span><span class="bl-mr lang-mr">खंड 4 — संन्यास: आश्रम, वैराग्याचा दिवस आणि अग्निविधी</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">चतुर्थः खण्डः — संन्यासः आश्रमक्रमो वैराग्यदिनम् अग्निविधिश्च</div>
+<p class="meta"><span class="bl-en lang-en">Janaka of Videha asks Yājñavalkya to expound renunciation, and receives the text's longest answer: the order of the āśramas, the rule that the very day dispassion arises one must renounce that day, and the fire rite of the renunciation offering · 21 sentences · Janaka asks · 1 khaṇḍa</span><span class="bl-mr lang-mr">विदेहाचा जनक याज्ञवल्क्यांना संन्यास सांगण्याची विनंती करतो, आणि त्याला ग्रंथातील सर्वात दीर्घ उत्तर मिळते: आश्रमांचा क्रम, ज्या दिवशी वैराग्य होईल त्याच दिवशी संन्यास घ्यावा हा नियम, आणि संन्यासाच्या इष्टीचा अग्निविधी · 21 वाक्ये · जनक विचारतो · 1 खंड</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Janaka, king of Videha, comes to Yājñavalkya with the request that gives the Upaniṣad its fame: &#x27;Revered sir, expound renunciation to me.&#x27; The answer falls in three movements. First, the order: having completed studentship, one should become a householder; having been a householder, a forest-dweller; having been a forest-dweller, one should wander forth. But the order is immediately subordinated to its motive: or one may wander forth directly from studentship, or from the house, or from the forest — for whatever one&#x27;s state, vowed or unvowed, graduated or not, one&#x27;s fire lapsed or never taken, the very day one becomes dispassionate, that very day one should renounce. Second, the rite: some make the offering to Prajāpati; that is not to be done — the offering is to be made as the āgneyī, for fire is breath, and by it one makes breath itself; and as the traidhātavīyā, whose three constituents are sattva, rajas and tamas; then, with the mantra &#x27;This is your womb, O born of the Ṛtvijs…&#x27;, one should smell the fire — for fire&#x27;s womb is breath: &#x27;Go to breath, svāhā.&#x27; Third, the provision for having no fire: bring fire from the village and have it smelled as before; if fire is not found, offer in water, for the waters are all the gods; having offered and taken up the remnant, one should eat the ghee-mixed, wholesome oblation; the mantra of release is found thus in the trayī; that is brahman, that is to be worshipped. Janaka assents, and the khaṇḍa closes.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>वैदेह राजा जनक याज्ञवल्क्याकडे ते मागणे घेऊन येतो ज्यामुळे उपनिषदाला त्याची प्रसिद्धी मिळाली: &#x27;भगवन्, मला संन्यास सांगा.&#x27; उत्तर तीन भागांत येते. पहिला, क्रम: ब्रह्मचर्य पूर्ण करून गृहस्थ व्हावे; गृहस्थ होऊन वनवासी व्हावे; वनवासी होऊन परिव्राजक व्हावे. पण क्रम लगेच त्याच्या प्रेरणेच्या अधीन केला जातो: किंवा ब्रह्मचर्यापासूनच, घरातून किंवा वनातून सरळ परिव्रजन करावे — कारण कोणत्याही अवस्थेत, व्रतस्थ वा अव्रतस्थ, स्नातक वा अस्नातक, अग्नी गेलेला वा कधीच न घेतलेला असला तरी, ज्या दिवशी वैराग्य उत्पन्न होईल, त्याच दिवशी संन्यास घ्यावा. दुसरा, विधी: काही होम प्रजापतीला करतात; ते करू नये — होम आग्नेयी म्हणून करावा, कारण अग्नी म्हणजे प्राण, आणि त्याने प्राणच केला जातो; आणि त्रैधातवीय म्हणून, ज्याचे तीन धातू सत्त्व, रजस् व तमस् आहेत; मग &#x27;ही तुझी योनी आहे, ऋत्विजांपासून जन्मलेल्या…&#x27; या मंत्राने अग्नीचा वास घ्यावा — कारण अग्नीची योनी प्राण आहे: &#x27;प्राणाकडे जा, स्वाहा.&#x27; तिसरा, अग्नी नसल्यास तरतूद: गावातून अग्नी आणून पूर्वीप्रमाणे त्याचा वास घ्यावा; अग्नी सापडला नाही तर पाण्यात होम करावा, कारण पाणी म्हणजे सर्व देव; होम करून व उच्छिष्ट उचलून तूपमिश्रित, आरोग्यदायी हवी खावी; मोक्षाचा मंत्र अशा प्रकारे त्रयीत सापडतो; ते ब्रह्म आहे, त्याची उपासना करावी. जनक सहमती देतो, आणि खंड संपतो.</p></div>
+<ul class="themes lang-en"><li>Janaka Vaideha&#x27;s request: &#x27;Revered sir, expound renunciation to me&#x27; (4.1)</li><li>The āśrama order: student, householder, forest-dweller, wanderer (4)</li><li>Or directly from any stage: the very day dispassion arises, that very day renounce — whatever one&#x27;s vows, graduation or fire (4)</li><li>The offering: not to Prajāpati but the āgneyī — fire is breath — and the traidhātavīyā, of sattva, rajas and tamas (4)</li><li>The fire mantra in its corrected form, and the smelling of the fire (4)</li><li>No fire? Offer in water — the waters are all the gods; the remnant eaten; the mantra of release found in the trayī (4)</li></ul><ul class="themes lang-mr"><li>जनक वैदेहाचे मागणे: &#x27;भगवन्, मला संन्यास सांगा&#x27; (4.1)</li><li>आश्रम-क्रम: विद्यार्थी, गृहस्थ, वनवासी, परिव्राजक (4)</li><li>किंवा कोणत्याही टप्प्यापासून सरळ: वैराग्य उत्पन्न होईल त्याच दिवशी संन्यास घ्यावा — व्रते, पदवी वा अग्नी कसेही असोत (4)</li><li>होम: प्रजापतीला नव्हे, तर आग्नेयी — अग्नी म्हणजे प्राण — आणि सत्त्व, रजस् व तमस् यांची त्रैधातवीय (4)</li><li>दुरुस्त रूपातील अग्निमंत्र, आणि अग्नीचा वास घेणे (4)</li><li>अग्नी नाही? पाण्यात होम करावा — पाणी म्हणजे सर्व देव; उच्छिष्ट खावे; मोक्षाचा मंत्र त्रयीत सापडतो (4)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Form in this khaṇḍa</span><span class="bl-mr lang-mr">या खंडातील गद्य</span></h2><ul><li><a href="khanda-4.html"><span class="deva">गद्य</span> &middot; Prose (gadya) &middot; 1 khaṇḍa &middot; 21 sentences</a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All forms in the Jābāla Upaniṣad →</span><span class="bl-mr lang-mr">जाबाल उपनिषदातील सर्व रूपे →</span></a></p></div>
+<h2><span class="bl-en lang-en">Khaṇḍas</span><span class="bl-mr lang-mr">खण्ड</span></h2>
+
+<a class="verse-link" href="khanda-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 4</span><span class="bl-mr lang-mr">खण्ड 4</span></span>
+  <span><span class="deva verse-first">अथ हैनं जनको वैदेहो याज्ञवल्क्यमुपसमेत्योवाच भगवन्संन्यासं ब्रूहीति । स होवाच याज्ञवल्क्यः । ब्रह्मचर्यं परिसमाप्य गृही भवेत् । गृही भूत्वा वनी भवेत् । वनी भूत्वा प्रव्रजेत् । यदि वेतरथा ब्रह्मचर्यादेव प्रव्रजेद्गृहाद्वा वनाद्वा ॥ अथ पुनरव्रती वा व्रती वा स्नातको वाऽस्नातको वोत्सन्नाग्निरनग्निको वा यदहरेव विरजेत्तदहरेव प्रव्रजेत् । तद्धैके प्राजापत्यामेवेष्टिं कुर्वन्ति । तदु तथा न कुर्यादाग्नेयीमेव कुर्यात् ॥ अग्निर्ह वै प्राणः प्राणमेव तथा करोति ॥ त्रैधातवीयामेव कुर्यात् । एतयैव त्रयो धातवो यदुत सत्त्वं रजस्तम इति ॥ अयं ते योनिरृत्विजो यतो जातो अरोचथाः । तं जानन्नग्न आरोहाथा नो वर्धय रयिम् । इत्यनेन मन्त्रेणाग्निमाजिघ्रेत् ॥ एष ह वा अग्नेर्योनिर्यः प्राणः प्राणं गच्छ स्वाहेत्येवमेवैतदाह ॥ ग्रामादग्निमाहृत्य पूर्वदग्निमाघ्रापयेत् ॥ यद्यग्निं न विन्देदप्सु जुहुयात् । आपो वै सर्वा देवताः सर्वाभ्यो देवताभ्यो जुहोमि स्वाहेति हुत्वोधृत्य प्राश्नीयात्साज्यं हविरनामयं मोक्षमन्त्रः त्रय्यैवं वदेत् । एतद्ब्रह्मैतदुपासितव्यम् । एवमेवैतद्भगवन्निति वै याज्ञवल्क्यः</span><br><span class="meta">21 sentences</span></span>
+</a>
+<div class="pagenav"><a href="../khanda-03/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous khaṇḍa</span><span class="bl-mr lang-mr">← मागील खण्ड</span></div><div><span class="bl-en lang-en">Khaṇḍa 3 — The Śatarudrīya Japa</span><span class="bl-mr lang-mr">खंड 3 — शतरुद्रीय जप</span></div></a><a class="next" href="../khanda-05/index.html"><div class="lbl"><span class="bl-en lang-en">Next khaṇḍa →</span><span class="bl-mr lang-mr">पुढील खण्ड →</span></div><div><span class="bl-en lang-en">Khaṇḍa 5 — The Self as the True Yajñopavīta, and the Wandering Ascetic</span><span class="bl-mr lang-mr">खंड 5 — आत्मा हेच खरे यज्ञोपवीत, आणि परिव्राजक संन्यासी</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Jābāla Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">जाबाल उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'jabala-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

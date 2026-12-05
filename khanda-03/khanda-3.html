@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Khaṇḍa 3 — Jābāla Upaniṣad: “अथ हैनं ब्रह्मचारिण ऊचुः किं जप्येनामृतत्वं ब्रूहीति ॥ स होवाच याज्ञवल्क्यः…” — English and Marathi translation, word-by-word analysis and commentary. Jābāla Upaniṣad Study.">
+<title>Khaṇḍa 3 — Jābāla Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Jābāla Upaniṣad Study</span><span class="bl-mr lang-mr">जाबाल उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Jābāla</span><span class="bl-mr lang-mr">जाबाल</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 3 — The Śatarudrīya Japa</span><span class="bl-mr lang-mr">खंड 3 — शतरुद्रीय जप</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 3</span><span class="bl-mr lang-mr">खण्ड 3</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 3</span><span class="bl-mr lang-mr">खण्ड 3</span></h1>
+<p class="meta"><span class="bl-en lang-en">तृतीयः खण्डः — शतरुद्रीयजपः · Khaṇḍa 3 of 6</span><span class="bl-mr lang-mr">तृतीयः खण्डः — शतरुद्रीयजपः · खण्ड 3 / 6</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">ब्रह्मचारिणः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">The brahmacārins (questioning Yājñavalkya)</span></span><span class="chandas"><span class="lang-mr">गद्य &mdash; 4 वाक्ये</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; gadya (prose) &mdash; 4 sentences</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अथ हैनं ब्रह्मचारिण ऊचुः किं जप्येनामृतत्वं ब्रूहीति ॥ स होवाच याज्ञवल्क्यः । शतरुद्रियेणेत्येतान्येव ह वा अमृतस्य नामानि ॥ एतैर्ह वा अमृतो भवतीति एवमेवैतद्याज्ञवल्क्यः</div>
+  <div class="verse-iast">atha hainaṃ brahmacāriṇa ūcuḥ kiṃ japyenāmṛtatvaṃ brūhīti || sa hovāca yājñavalkyaḥ | śatarudriyeṇetyetānyeva ha vā amṛtasya nāmāni || etairha vā amṛto bhavatīti evamevaitadyājñavalkyaḥ</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">3.1 अथ ह एनम् ब्रह्मचारिण ऊचुः किम् जप्येन अमृतत्वम् ब्रूहि इति ॥ 3.2 सः ह उवाच याज्ञवल्क्यः । 3.3 शतरुद्रियेण इति एतानि एव ह वा अमृतस्य नामानि ॥ 3.4 एतैः ह वा अमृतः भवति इति एवम् एव एतत् याज्ञवल्क्यः ॥</div><div class="vig-iast">3.1 atha ha enam brahmacāriṇa ūcuḥ kim japyena amṛtatvam brūhi iti || 3.2 saḥ ha uvāca yājñavalkyaḥ | 3.3 śatarudriyeṇa iti etāni eva ha vā amṛtasya nāmāni || 3.4 etaiḥ ha vā amṛtaḥ bhavati iti evam eva etat yājñavalkyaḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अथ ह एनम् ब्रह्मचारिण ऊचुः । किम् जप्येन अमृतत्वम् ब्रूहि इति । सः ह याज्ञवल्क्यः उवाच । शतरुद्रियेण इति । एतानि एव ह वा अमृतस्य नामानि (सन्ति) । एतैः ह वा अमृतः भवति इति । एवम् एव एतत् याज्ञवल्क्यः (उवाच) ।</div><div class="vig-iast">atha ha enam brahmacāriṇa ūcuḥ | kim japyena amṛtatvam brūhi iti | saḥ ha yājñavalkyaḥ uvāca | śatarudriyeṇa iti | etāni eva ha vā amṛtasya nāmāni (santi) | etaiḥ ha vā amṛtaḥ bhavati iti | evam eva etat yājñavalkyaḥ (uvāca) |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Then the brahmacārins said to him: “By the recitation of what does one attain immortality? Tell us.” Yājñavalkya said: “By the Śatarudrīya. These are indeed the very names of the immortal. By these, indeed, one becomes immortal.” “Thus indeed is this, Yājñavalkya.”</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नंतर ब्रह्मचारी त्याला म्हणाले: “कोणाचा जप केल्याने अमृतत्व मिळते? सांगा.” याज्ञवल्क्य म्हणाला: “शतरुद्रीयाने. हीच खरोखर अमृताची नावे आहेत. यांनीच खरोखर माणूस अमर होतो.” “हे खरोखर असेच आहे, याज्ञवल्क्या.”</p></div></div>
+</div>
+
+<h2>उपनिषद्ब्रह्मयोगिव्याख्या &middot; Upaniṣadbrahmayogin's Vyākhyā</h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>तृतीयः खण्डः</p><p>अविमुक्तज्ञानोपायः</p><p>अथ हैनं ब्रह्मचारिण ऊचुः । किं जप्येनामृतत्वं ब्रूहीति । स होवाच याज्ञवल्क्यः । शतरुद्रियेणेति । एतान्येव ह वा अमृतस्य नामधेयानि । एतैर्ह वा अमृतो भवतीति ॥ १ ॥</p><p>अविमुक्तयाथात्म्यज्ञानोपायं ब्रह्मचारिणः पृच्छन्तीत्याह — अथेति । अथ अत्रिप्रश्ननिर्णयानन्तरं ह किलैनं याज्ञवल्क्यं तच्छिष्या ब्रह्मचारिण ऊचुः । किं जप्येनामृतत्वं केन जप्येनामृतत्वसाधनज्ञानं जायते तद्ब्रूहि भगवन्निति । तैः पृष्टः स होवाच याज्ञवल्क्यः । किमिति । कैवल्यादिपञ्चरुद्रेण रुद्राध्यायेन वेति अमृतत्वसाधनज्ञानं जायते ततोऽमृतत्वमित्येतानि शतरुद्राभिधानानि अमृतस्वरूपरुद्रनामधेयानि भवन्ति । एतैः शतरुद्रीयजपैः चित्तशुद्धिप्राप्यज्ञानद्वारा शतरुद्रजापी मुनिरमृतो भवति । इतिशब्दः खण्डसमाप्त्यर्थः ॥ १ ॥</p><p>इति तृतीयः खण्डः</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The Third Khaṇḍa</p><p>The Means to the Knowledge of the Avimukta</p><p>“Then the brahmacārins said to him: ‘Tell [us] by what recitation [comes] immortality.’ Yājñavalkya said: ‘By the Śatarudrīya. These, indeed, are the names of the Immortal. By these, indeed, one becomes immortal.’” ॥ 1 ॥</p><p>The brahmacārins ask about the means to the knowledge of the Avimukta’s true nature: so [the text] says — “Then”. Then, after Atri’s question had been settled, his pupils, the brahmacārins, indeed said to him, Yājñavalkya: “By what recitation [comes] immortality — by what recitation is the knowledge that is the means to immortality born? Tell [us] that, revered sir.” Asked by them, Yājñavalkya said. What [did he say]? By the Rudra-chapter — the five Rudras headed by Kaivalya — the knowledge that is the means to immortality arises, and from it immortality: these designations of the Śatarudra are the names of Rudra, whose nature is immortality. By these repetitions of the Śatarudrīya, through the knowledge attained by purity of mind, the sage who repeats the Śatarudra becomes immortal. The word “iti” marks the end of the khaṇḍa. ॥ 1 ॥</p><p>Here ends the third khaṇḍa.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तृतीय खण्ड</p><p>अविमुक्तज्ञानाचा उपाय</p><p>“तेव्हा ब्रह्मचारी त्याला म्हणाले: ‘कोणत्या जपाने अमृतत्व [मिळते], ते सांग.’ याज्ञवल्क्य म्हणाला: ‘शतरुद्रीयाने. हीच खरोखर अमृताची नामधेये आहेत. यांच्यामुळेच खरोखर मनुष्य अमर होतो.’” ॥ १ ॥</p><p>ब्रह्मचारी अविमुक्ताच्या याथात्म्यज्ञानाचा उपाय विचारतात: असे [ग्रंथ] सांगतो — “तेव्हा”. तेव्हा, अत्रीचा प्रश्न निर्णीत झाल्यानंतर, त्याचे शिष्य ब्रह्मचारी खरोखर त्याला, याज्ञवल्क्याला, म्हणाले: “कोणत्या जपाने अमृतत्व [मिळते] — कोणत्या जपाने अमृतत्वाचे साधन असलेले ज्ञान जन्माला येते? ते सांग, भगवन्.” त्यांनी विचारले असता याज्ञवल्क्य म्हणाला. काय [म्हणाला]? कैवल्यादी पाच रुद्रांनी युक्त अशा रुद्राध्यायाने अमृतत्वाचे साधन असलेले ज्ञान जन्माला येते आणि त्यातून अमृतत्व मिळते: शतरुद्राची ही अभिधाने अमृतस्वरूप रुद्राची नामधेये आहेत. शतरुद्रीयाच्या या जपांनी, चित्तशुद्धीने प्राप्त होणाऱ्या ज्ञानाद्वारे, शतरुद्राचा जप करणारा मुनी अमर होतो. “इति” शब्द खण्डाच्या समाप्तीसाठी आहे. ॥ १ ॥</p><p>इथे तृतीय खण्ड समाप्त.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अथ</span>
+    <span class="word-iast">atha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., adverb of sequence</span><span class="bl-mr lang-mr">अव्यय, क्रियाविशेषण क्रम चे</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: atha</span><span class="bl-mr lang-mr">या खण्डात: atha</span></div>
+  <p class="word-meaning lang-en">then, next — after Atri&#x27;s question</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नंतर</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ह</span>
+    <span class="word-iast">ha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., emphatic/narrative particle</span><span class="bl-mr lang-mr">अव्यय, भारवाचक/कथनात्मक निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: hainaṃ</span><span class="bl-mr lang-mr">या खण्डात: hainaṃ</span></div>
+  <p class="word-meaning lang-en">indeed, verily (narrative)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर (कथनातील अव्यय)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एनम्</span>
+    <span class="word-iast">enam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m. of enad/etad</span><span class="bl-mr lang-mr">enad/etad चे द्वितीया एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: hainaṃ</span><span class="bl-mr lang-mr">या खण्डात: hainaṃ</span></div>
+  <p class="word-meaning lang-en">him — Yājñavalkya</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला — याज्ञवल्क्याला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मचारिण</span>
+    <span class="word-iast">brahmacāriṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. as received — written without visarga in both e-text witnesses; the plural is proved by the verb ūcuḥ (merge note)</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी म्हणून मिळालेले — लिहिलेले शिवाय विसर्ग मध्ये दोन्ही e-text witnesses; बहुवचन आहे proved क्रियापद द्वारे ūcuḥ (विलीन होणे टीप)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: brahmacāriṇa</span><span class="bl-mr lang-mr">या खण्डात: brahmacāriṇa</span></div>
+  <p class="word-meaning lang-en">the brahmacārins, Vedic students — here Yājñavalkya&#x27;s own pupils, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मचारी, वेदाध्ययन करणारे शिष्य — व्याख्येप्रमाणे याज्ञवल्क्याचे शिष्य</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ऊचुः</span>
+    <span class="word-iast">ūcuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">perf. 3rd pl. of √vac</span><span class="bl-mr lang-mr">√vac चे परोक्ष भूतकाळ तृतीय पुरुष अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ūcuḥ</span><span class="bl-mr lang-mr">या खण्डात: ūcuḥ</span></div>
+  <p class="word-meaning lang-en">they said</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणाले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किम्</span>
+    <span class="word-iast">kim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n. of kim, interrogative pronoun</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी kim चे, प्रश्नार्थक सर्वनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: kiṃ</span><span class="bl-mr lang-mr">या खण्डात: kiṃ</span></div>
+  <p class="word-meaning lang-en">what?</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काय, कोणते</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जप्येन</span>
+    <span class="word-iast">japyena</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. sg. n., from √jap</span><span class="bl-mr lang-mr">तृतीया एकवचन नपुंसकलिंगी, √jap पासून</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: japyenāmṛtatvaṃ</span><span class="bl-mr lang-mr">या खण्डात: japyenāmṛtatvaṃ</span></div>
+  <p class="word-meaning lang-en">by recitation, by the muttered repetition (japa) of a sacred text</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जपाने, जप केल्याने</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतत्वम्</span>
+    <span class="word-iast">amṛtatvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n., from amṛta + -tva</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी, amṛta + -tva पासून</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: japyenāmṛtatvaṃ</span><span class="bl-mr lang-mr">या खण्डात: japyenāmṛtatvaṃ</span></div>
+  <p class="word-meaning lang-en">immortality, deathlessness — the Vyākhyā: the knowledge that is the means to immortality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृतत्व, अमरत्व — व्याख्या: अमृतत्वाचे साधन असलेले ज्ञान</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रूहि</span>
+    <span class="word-iast">brūhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">impv. 2nd sg. of √brū</span><span class="bl-mr lang-mr">√brū चे आज्ञार्थ द्वितीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: brūhīti</span><span class="bl-mr lang-mr">या खण्डात: brūhīti</span></div>
+  <p class="word-meaning lang-en">tell! say!</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., quotative particle</span><span class="bl-mr lang-mr">अव्यय, उद्धरणवाचक निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: brūhīti</span><span class="bl-mr lang-mr">या खण्डात: brūhīti</span></div>
+  <p class="word-meaning lang-en">thus — closes the quoted speech</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे — उद्धृत वाक्याचा शेवट</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of tad</span><span class="bl-mr lang-mr">tad चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sa</span><span class="bl-mr lang-mr">या खण्डात: sa</span></div>
+  <p class="word-meaning lang-en">he</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उवाच</span>
+    <span class="word-iast">uvāca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">perf. 3rd sg. of √vac</span><span class="bl-mr lang-mr">√vac चे परोक्ष भूतकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: hovāca</span><span class="bl-mr lang-mr">या खण्डात: hovāca</span></div>
+  <p class="word-meaning lang-en">said</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणाला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">याज्ञवल्क्यः</span>
+    <span class="word-iast">yājñavalkyaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: yājñavalkyaḥ</span><span class="bl-mr lang-mr">या खण्डात: yājñavalkyaḥ</span></div>
+  <p class="word-meaning lang-en">Yājñavalkya, the teacher</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याज्ञवल्क्य</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शतरुद्रियेण</span>
+    <span class="word-iast">śatarudriyeṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. sg. n.</span><span class="bl-mr lang-mr">तृतीया एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: śatarudriyeṇetyetānyeva</span><span class="bl-mr lang-mr">या खण्डात: śatarudriyeṇetyetānyeva</span></div>
+  <p class="word-meaning lang-en">by the Śatarudrīya — the hymn of the hundred Rudras (the Rudrādhyāya of the Yajurveda)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शतरुद्रीयाने — शंभर रुद्रांचे स्तोत्र (रुद्राध्याय)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतानि</span>
+    <span class="word-iast">etāni</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. n. of etad</span><span class="bl-mr lang-mr">etad चे प्रथमा अनेकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: śatarudriyeṇetyetānyeva</span><span class="bl-mr lang-mr">या खण्डात: śatarudriyeṇetyetānyeva</span></div>
+  <p class="word-meaning lang-en">these</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., emphatic particle</span><span class="bl-mr lang-mr">अव्यय, भारवाचक निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: śatarudriyeṇetyetānyeva</span><span class="bl-mr lang-mr">या खण्डात: śatarudriyeṇetyetānyeva</span></div>
+  <p class="word-meaning lang-en">only, indeed, very</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, खरोखर</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वा</span>
+    <span class="word-iast">vā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., particle</span><span class="bl-mr lang-mr">अव्यय, निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: vā</span><span class="bl-mr lang-mr">या खण्डात: vā</span></div>
+  <p class="word-meaning lang-en">indeed, as is well known (here emphatic, not &#x27;or&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर (येथे निश्चितार्थी)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतस्य</span>
+    <span class="word-iast">amṛtasya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gen. sg. m./n. of amṛta</span><span class="bl-mr lang-mr">amṛta चे षष्ठी एकवचन पुल्लिंगी/नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: amṛtasya</span><span class="bl-mr lang-mr">या खण्डात: amṛtasya</span></div>
+  <p class="word-meaning lang-en">of the immortal, of immortality — the Vyākhyā: of Rudra whose nature is immortality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृताचा, अमराचा — व्याख्या: अमृतस्वरूप रुद्राची</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नामानि</span>
+    <span class="word-iast">nāmāni</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. n. of nāman</span><span class="bl-mr lang-mr">nāman चे प्रथमा अनेकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: nāmāni</span><span class="bl-mr lang-mr">या खण्डात: nāmāni</span></div>
+  <p class="word-meaning lang-en">names — witness B reads nāmadheyāni, &#x27;designations&#x27;; the merged text keeps A&#x27;s nāmāni (merge note)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नावे — पाठांतर &#x27;नामधेयानि&#x27;; प्राप्त पाठ &#x27;नामानि&#x27; ठेवला आहे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतैः</span>
+    <span class="word-iast">etaiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. pl. n. of etad</span><span class="bl-mr lang-mr">etad चे तृतीया अनेकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: etairha</span><span class="bl-mr lang-mr">या खण्डात: etairha</span></div>
+  <p class="word-meaning lang-en">by these (names)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यांनी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतः</span>
+    <span class="word-iast">amṛtaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of amṛta</span><span class="bl-mr lang-mr">amṛta चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: amṛto</span><span class="bl-mr lang-mr">या खण्डात: amṛto</span></div>
+  <p class="word-meaning lang-en">immortal, deathless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमर, अमृत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवति</span>
+    <span class="word-iast"><span class="bl-en lang-en">bhavati</span><span class="bl-mr lang-mr">bhavati</span></span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √bhū</span><span class="bl-mr lang-mr">√bhū चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: bhavatīti</span><span class="bl-mr lang-mr">या खण्डात: bhavatīti</span></div>
+  <p class="word-meaning lang-en">becomes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एवम्</span>
+    <span class="word-iast">evam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., adverb</span><span class="bl-mr lang-mr">अव्यय, क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: evamevaitadyājñavalkyaḥ</span><span class="bl-mr lang-mr">या खण्डात: evamevaitadyājñavalkyaḥ</span></div>
+  <p class="word-meaning lang-en">thus — in the closing assent formula</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे — समारोपाच्या संमतीवाक्यात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom./acc. sg. n. of etad</span><span class="bl-mr lang-mr">etad चे प्रथमा/द्वितीया एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: evamevaitadyājñavalkyaḥ</span><span class="bl-mr lang-mr">या खण्डात: evamevaitadyājñavalkyaḥ</span></div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The shortest khaṇḍa names the means. Asked by what recitation immortality is won, Yājñavalkya answers with a practice, not a doctrine: the Śatarudrīya, the hundred names of Rudra. The names are not labels for something else — they are &#x27;the names of the immortal&#x27; itself, and by them one becomes immortal. The Vyākhyā spells out the mechanism: repetition of the Rudra names purifies the mind, and through the knowledge that then arises the reciter becomes deathless; the Vyākhyā&#x27;s introduction accordingly counts Śatarudrīya-japa among the preparations — together with renunciation of all works — of those fit for this Upaniṣad&#x27;s knowledge. Japa here is not a rival to knowledge but its doorway.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सर्वांत लहान खंड साधन सांगतो. कोणाचा जप केल्याने अमृतत्व मिळते, या प्रश्नाला याज्ञवल्क्य तत्त्वज्ञानाने नव्हे तर साधनेने उत्तर देतो: शतरुद्रीय, रुद्राची शंभर नावे. ती नावे दुसऱ्या कशाची तरी ओळखचिन्हे नाहीत — ती &#x27;अमृताचीच नावे&#x27; आहेत आणि त्यांनी माणूस अमर होतो. व्याख्या त्याची प्रक्रिया उलगडते: रुद्रनामांच्या जपाने चित्त शुद्ध होते आणि मग उगवणाऱ्या ज्ञानाद्वारे जप करणारा अमर होतो; म्हणूनच व्याख्येची प्रस्तावना शतरुद्रीयजपाला — सर्व कर्मांच्या संन्यासाबरोबर — या उपनिषदाच्या ज्ञानासाठी पात्र बनवणाऱ्या तयारीत मोजते. येथे जप ज्ञानाचा प्रतिस्पर्धी नाही, तर त्याचे दार आहे.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">A reads amṛtasya nāmāni; B and the Adyar edition's typeset mūla read nāmadheyāni, and the Vyākhyā's gloss also uses nāmadheyāni in its own prose. The 1872 print's lemma supports A — A stands. The subject brahmacāriṇa is written without visarga in A and B alike; the plural is proved by the verb ūcuḥ — kept as received.</span><span class="bl-mr lang-mr">A amṛtasya nāmāni वाचतो; B आणि अड्यारचे छापील मूल nāmadheyāni, आणि व्याख्येची टीकाही स्वतःच्या गद्यात nāmadheyāni वापरते. 1872 चे प्रतीक A ला आधार देते — A कायम. brahmacāriṇa हा कर्ता A आणि B दोन्हींत विसर्गाशिवाय लिहिला आहे; बहुवचन ūcuḥ या क्रियापदाने सिद्ध होते — मिळाल्याप्रमाणे ठेवले आहे.</span></div>
+
+<div class="pagenav"><a href="../khanda-02/khanda-2.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Khaṇḍa 2</span><span class="bl-mr lang-mr">खण्ड 2</span></div></a><a class="next" href="../khanda-04/khanda-4.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Khaṇḍa 4</span><span class="bl-mr lang-mr">खण्ड 4</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Jābāla Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">जाबाल उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'jabala-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
